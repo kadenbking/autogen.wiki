@@ -275,7 +275,7 @@ If that works successfully, you're ready to test it through **Event Bridge**!
 
 On a successful deployment, run: 
 ```bash
-nslookup ecs.yourdomain.com
+nslookup <Your A record from CloudFlare>
 ```
 
 It should display the new public IP!
