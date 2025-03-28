@@ -196,7 +196,6 @@ aws lambda create-function \
 
 In **AWS Lambda Console**, go to **Configuration** -> **Environment Variables**, and add:
 | CLOUDFLARE_API_TOKEN | Your Cloudflare API Token         |
-|----------------------|-----------------------------------|
 | CLOUDFLARE_ZONE_ID   | Your Cloudflare Zone ID           |
 | SUBDOMAIN            | Your A record from CloudFlare     |
 | ecs.yourdomain.com   | Your ECS Cluster Name             |
