@@ -195,6 +195,8 @@ aws lambda create-function \
 ## Step 6: Configure Lambda Environment Variables
 
 In **AWS Lambda Console**, go to **Configuration** -> **Environment Variables**, and add:
+| Key                  | Value                             |
+|----------------------|-----------------------------------|
 | CLOUDFLARE_API_TOKEN | Your Cloudflare API Token         |
 | CLOUDFLARE_ZONE_ID   | Your Cloudflare Zone ID           |
 | SUBDOMAIN            | Your A record from CloudFlare     |
